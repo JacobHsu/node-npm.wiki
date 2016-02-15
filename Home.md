@@ -3,4 +3,8 @@ Welcome to the node-npm wiki!
 
 [![NPM](https://nodei.co/npm/express.png?downloads=true&stars=true)](https://www.npmjs.com/package/express)
 
-[![NPM](https://nodei.co/npm/nodemailer.png?downloads=true&stars=true)](https://www.npmjs.com/package/nodemailer)
+[![NPM](https://nodei.co/npm/nodemailer.png?downloads=true&stars=true)](https://www.npmjs.com/package/nodemailer)  
+
+
+[![NPM](https://nodei.co/npm/morgan.png?downloads=true&stars=true)](https://www.npmjs.com/package/morgan)  
+HTTP request logger middleware for node.js  
