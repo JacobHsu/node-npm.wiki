@@ -8,3 +8,6 @@ Welcome to the node-npm wiki!
 
 [![NPM](https://nodei.co/npm/morgan.png?downloads=true&stars=true)](https://www.npmjs.com/package/morgan)  
 HTTP request logger middleware for node.js  
+
+[![NPM](https://nodei.co/npm/node-notifier.png?downloads=true&stars=true)](https://www.npmjs.com/package/node-notifier)  
+A Node.js module for sending notifications on native Mac, Windows (post and pre 8) and Linux (or Growl as fallback)  
