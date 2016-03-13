@@ -11,3 +11,6 @@ HTTP request logger middleware for node.js
 
 [![NPM](https://nodei.co/npm/node-notifier.png?downloads=true&stars=true)](https://www.npmjs.com/package/node-notifier)  
 A Node.js module for sending notifications on native Mac, Windows (post and pre 8) and Linux (or Growl as fallback)  
+
+[![NPM](https://nodei.co/npm/commander.png?downloads=true&stars=true)](https://www.npmjs.com/package/commander)  
+the complete solution for node.js command-line programs 
