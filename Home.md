@@ -1,7 +1,8 @@
-Welcome to the node-npm wiki!
 
 
-[![NPM](https://nodei.co/npm/express.png?downloads=true&stars=true)](https://www.npmjs.com/package/express)
+[![NPM](https://nodei.co/npm/express.png?downloads=true&stars=true)](https://www.npmjs.com/package/express)  
+[![NPM](https://nodei.co/npm/express-useragent.png?downloads=true&stars=true)](https://www.npmjs.com/package/express-useragent)  
+ExpressJS/Connect/TrinteJS user-agent middleware exposing
 
 [![NPM](https://nodei.co/npm/nodemailer.png?downloads=true&stars=true)](https://www.npmjs.com/package/nodemailer)  
 https://nodemailer.com/  
