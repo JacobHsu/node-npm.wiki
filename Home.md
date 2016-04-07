@@ -16,6 +16,8 @@ A Node.js module for sending notifications on native Mac, Windows (post and pre 
 [![NPM](https://nodei.co/npm/commander.png?downloads=true&stars=true)](https://www.npmjs.com/package/commander)  
 the complete solution for node.js command-line programs 
 
+[![NPM](https://nodei.co/npm/log.png?downloads=true&stars=true)](https://www.npmjs.com/package/log)  
+Tiny logger with streaming reader  
 
 [![NPM](https://nodei.co/npm/node-uuid.png?downloads=true&stars=true)](https://www.npmjs.com/package/node-uuid)  
 Rigorous implementation of RFC4122 (v1 and v4) UUIDs.  
