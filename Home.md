@@ -8,6 +8,7 @@ ExpressJS/Connect/TrinteJS user-agent middleware exposing
 [![NPM](https://nodei.co/npm/nodemailer.png?downloads=true&stars=true)](https://www.npmjs.com/package/nodemailer)  
 https://nodemailer.com/  
 
+[![NPM](https://nodei.co/npm/mocha.png?downloads=true&stars=true)](https://www.npmjs.com/package/mocha)     
 [![NPM](https://nodei.co/npm/morgan.png?downloads=true&stars=true)](https://www.npmjs.com/package/morgan)  
 HTTP request logger middleware for node.js  
 
