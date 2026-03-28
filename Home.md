@@ -23,3 +23,7 @@ Tiny logger with streaming reader
 
 [![NPM](https://nodei.co/npm/node-uuid.png?downloads=true&stars=true)](https://www.npmjs.com/package/node-uuid)  
 Rigorous implementation of RFC4122 (v1 and v4) UUIDs.  
+
+
+[![NPM](https://nodei.co/npm/pm2.png?downloads=true&stars=true)](https://www.npmjs.com/package/pm2)  
+PM2 is a production process manager for Node.js/Bun applications with a built-in load balancer.  
